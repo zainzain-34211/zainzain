@@ -1,0 +1,5 @@
+*{box-sizing:border-box}body{margin:0;font-family:Barlow,Arial,sans-serif;background:#ffffff;color:#171b19;line-height:1.7}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 5%;background:#171b19;color:#fff}.top a{color:#fff;text-decoration:none;margin-left:18px}.brand{font-family:"Barlow Condensed",Arial;font-weight:800;letter-spacing:2px;margin:0!important}
+.hero{padding:72px 5%;background:#171b19;color:#fff}.hero h1{font-family:"Barlow Condensed",Arial;font-size:64px;line-height:.95;text-transform:uppercase;margin:10px 0}.hero p{max-width:720px}.kicker{letter-spacing:3px;color:#d9f36b;font-size:12px;font-weight:700}
+.btn{display:inline-block;background:#d9f36b;color:#171b19;border-radius:3px;padding:12px 20px;text-decoration:none;font-weight:700;margin:12px 8px 0 0}.ghost{background:transparent;border:1px solid #fff}
+main{max-width:900px;margin:auto;padding:20px 5%}section{padding:28px 0;border-bottom:1px solid #dce1dc}h2{font-family:"Barlow Condensed",Arial;font-size:38px;text-transform:uppercase;line-height:1}a{color:#617e13}footer{padding:28px 5%;background:#171b19;color:#e7eae5}footer a{color:#e6ff88}
